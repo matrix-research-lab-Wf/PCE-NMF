@@ -634,6 +634,24 @@ USPS      & 0.9700 & 0.7396 & 0.9702 \\
 \end{tabular}
 \end{table}
 
+The prediction overlap in Fig.~\ref{fig:prediction_overlap} resolves
+these gains and losses at the sample level. On COIL100, the samples
+correct only under PCE-NMF outnumber those correct only under harmonic
+prediction; on YaleB the ordering reverses. Most unlabeled samples
+are either correct under both rules or incorrect under both rules.
+This descriptive diagnostic pools three existing matched runs per
+data set and is separate from the 20-run performance estimates above.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{analysis/figures/pce_harmonic_prediction_overlap.pdf}
+\caption{Overlap of PCE-NMF and harmonic-only predictions on unlabeled
+samples in three matched runs per data set. Each bar partitions the
+pooled samples by correctness under the two rules. COIL100 represents
+a factor-decision gain and YaleB a harmonic-decision gain.}
+\label{fig:prediction_overlap}
+\end{figure}
+
 \subsection{Parameter sensitivity and labeled-sample proportion}
 
 PCE-NMF parameters were selected on five development splits separate
